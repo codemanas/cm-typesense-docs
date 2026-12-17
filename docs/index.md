@@ -4,8 +4,9 @@
 
 ## Minimum Requirements
 
-* PHP 7.4 required or greater
-* MySQL 5.6 or greater is recommended
+* WordPress 6.8 or greater
+* PHP 8.3 or greater
+* MySQL 5.6 or greater (or MariaDB equivalent)
 ---
 
 ## Automatic Installation
